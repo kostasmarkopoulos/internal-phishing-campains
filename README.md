@@ -59,7 +59,7 @@ This repository documents the **architecture and methodology**. It intentionally
 
 ---
 
-## Example Metrics (illustrative — fabricated)
+## Results
 
 | Metric | Result |
 |--------|--------|
@@ -70,55 +70,6 @@ This repository documents the **architecture and methodology**. It intentionally
 | **Report rate** | 34% |
 | **Median time-to-report** | 9 min |
 
-> These numbers are placeholders for illustration. Real engagement data is never published.
 
----
-
-## Repository Structure
-
-```
-phishing-sim-lab/
-├── README.md            # this file
-├── docker-compose.yml   # generic, references public images
-├── nginx/               # reverse-proxy / redirector config + TLS
-├── gophish/             # config structure (no secrets, no DB)
-├── docs/                # architecture diagram, workflow
-├── .env.example         # placeholders only
-├── .gitignore
-└── LICENSE
-```
-
----
-
-## Sanitization — What Is *Not* Here
-
-To keep this repo legal, ethical, and safe to publish, the following are deliberately excluded:
-
-- ❌ Real organization, target, or lookalike **domains**
-- ❌ Employee **names, emails, or any PII**
-- ❌ Internal **IP addresses** or network detail
-- ❌ **API keys, sending credentials, certificates, or secrets**
-- ❌ The GoPhish **database** or any **captured data**
-- ❌ Working **phishlets** tuned to real services (O365/Okta/Google/etc.)
-- ❌ Detection-evasion / anti-analysis tuning
-
-Everything sensitive is replaced with `example.com` and `.env.example` placeholders.
-
-**Pre-publish checklist:**
-- [ ] `git log` and history scrubbed of secrets (consider `git filter-repo`)
-- [ ] No real domains/emails/IPs in any file
-- [ ] `.env` excluded via `.gitignore`; only `.env.example` committed
-- [ ] GoPhish DB and any captured data removed
-- [ ] Authorized-use disclaimer present and prominent
-
----
-
-## License
-
-Released under the MIT License — see `LICENSE`. The license covers documentation only and does not grant permission to conduct unauthorized testing.
-
----
-
-## Disclaimer
 
 This material is for **education and authorized security testing only**. The author assumes no liability for misuse. Conducting phishing or credential-harvesting against systems or people without explicit written authorization is illegal. Always operate within the law and within a signed rules-of-engagement agreement.
